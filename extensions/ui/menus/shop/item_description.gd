@@ -29,12 +29,11 @@ func _replace_separation() -> void: # necessary to maintain the same height of t
 			add_child(separator);
 			move_child(separator, h_box.get_index() + 1);
 
-		if _scroll_container.visible: # 3. after scroll container node
-			var separator = Control.new();
-			separator.rect_min_size.y = separation;
+		var separator = Control.new(); # 3. after scroll container node
+		separator.rect_min_size.y = separation;
 
-			add_child(separator);
-			move_child(separator, _scroll_container.get_index() + 1);
+		add_child(separator);
+		move_child(separator, _scroll_container.get_index() + 1);
 
 
 func _add_scroll_buttons_hint() -> void:
@@ -43,13 +42,13 @@ func _add_scroll_buttons_hint() -> void:
 	
     var scroll_buttons_hint_scene = load("res://mods-unpacked/%s/ui/scroll_buttons_hint.tscn" % MOD_DIR_NAME);
 
-    if not scroll_buttons_hint_scene:
+    if scroll_buttons_hint_scene == null:
         return
 
     var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
     var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
-    scroll_buttons_hint.move_to_left(scrollbar_width);
+    scroll_buttons_hint.move_left(scrollbar_width);
     scroll_buttons_hint.hide();
 
     add_child(scroll_buttons_hint);

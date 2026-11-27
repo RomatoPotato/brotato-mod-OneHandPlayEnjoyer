@@ -3,7 +3,7 @@ extends Control
 
 const OFFSET = 5;
 
-func move_to_left(distance: int) -> void:
+func move_left(distance: int) -> void:
 	var scroll_up_hint = get_node_or_null("ScrollUpHint");
 	var scroll_down_hint = get_node_or_null("ScrollDownHint");
 
