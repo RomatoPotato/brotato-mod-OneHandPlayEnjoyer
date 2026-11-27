@@ -2,6 +2,7 @@ extends "res://ui/menus/shop/item_description.gd";
 
 const MOD_DIR_NAME = "RomatoPotato-OneHandPlayEnjoyer";
 const SCROLL_BUTTONS_HINT_NODE_NAME = "ScrollButtonsHint"
+const SCROLL_STEP_OFFSET = 40; # for user to see previous info and not get confused
 
 func _ready() -> void :
     _replace_separation();
@@ -76,3 +77,13 @@ func _check_scrollbar() -> void:
 		_show_scroll_buttons_hint();
 	else:
 		_hide_scroll_buttons_hint();
+
+
+func handle_input(event: InputEvent):
+    var scroll_step = _scroll_container.rect_size.y - SCROLL_STEP_OFFSET;
+
+    if event is InputEventKey and event.pressed:
+        if event.physical_scancode == KEY_Z:
+            _scroll_container.scroll_vertical -= scroll_step
+        elif event.physical_scancode == KEY_X:
+            _scroll_container.scroll_vertical += scroll_step

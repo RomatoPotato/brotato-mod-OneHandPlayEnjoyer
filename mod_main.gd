@@ -8,3 +8,4 @@ func _init():
 	
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/item_description.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/base_shop.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/item_popup.gd"))
