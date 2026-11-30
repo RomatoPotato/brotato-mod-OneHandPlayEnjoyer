@@ -3,8 +3,13 @@ extends "res://ui/menus/shop/item_description.gd";
 const MOD_DIR_NAME = "RomatoPotato-OneHandPlayEnjoyer";
 const SCROLL_BUTTONS_HINT_NODE_NAME = "ScrollButtonsHint"
 const SCROLL_STEP_OFFSET = 40; # for user to see previous info and not get confused
+const COOP_SCROLL_UP_ACTION = "coop_scroll_up";
+const COOP_SCROLL_DOWN_ACTION = "coop_scroll_down";
 
-func _ready() -> void :
+func _ready() -> void : # TODO: убрать кнопки у кооп персонажей, играющих не с клавы
+    ._ready();
+
+    _ensure_coop_keyboard_actions();
     _replace_separation();
     _add_scroll_buttons_hint();
 		
@@ -12,6 +17,18 @@ func _ready() -> void :
 
     if v_bar:
         v_bar.connect("visibility_changed", self, "_check_scrollbar")
+
+
+func _ensure_coop_keyboard_actions() -> void: # without adding inputs they'll not work in coop
+    var remapped_device = CoopService.KEYBOARD_REMAPPED_DEVICE_ID;
+
+    var scroll_up_event = InputEventKey.new();
+    scroll_up_event.physical_scancode = KEY_Z;
+    InputService.add_action(COOP_SCROLL_UP_ACTION, remapped_device, 0, scroll_up_event);
+
+    var scroll_down_event = InputEventKey.new();
+    scroll_down_event.physical_scancode = KEY_X;
+    InputService.add_action(COOP_SCROLL_DOWN_ACTION, remapped_device, 0, scroll_down_event);
 
 
 func _replace_separation() -> void: # necessary to maintain the same height of this element

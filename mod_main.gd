@@ -6,6 +6,11 @@ func _init():
 	var full_dir = ModLoaderMod.get_unpacked_dir().plus_file(MOD_DIR_NAME)
 	var ext_dir = full_dir.plus_file("extensions");
 	
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/global/focus_emulator.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/item_description.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/base_shop.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/item_popup.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/character_panel_ui.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/character_selection.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/weapon_selection.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/difficulty_selection/difficulty_selection.gd"))

@@ -1,0 +1,33 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/scroll_buttons_hint.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_down_alt.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_up_alt.png" type="Texture" id=3]
+
+[node name="ScrollButtonsHintAlt" type="Control"]
+mouse_filter = 2
+script = ExtResource( 1 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="ScrollUpHint" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0.588235 )
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -90.0
+margin_top = -33.0
+margin_right = -45.0
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 5
+
+[node name="ScrollDownHint" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0.588235 )
+anchor_left = 1.0
+anchor_right = 1.0
+margin_left = -45.0
+margin_top = -33.0
+texture = ExtResource( 2 )
+expand = true
+stretch_mode = 5
