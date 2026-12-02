@@ -21,3 +21,4 @@ func _init():
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/difficulty_selection/difficulty_selection.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/end_run.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/coop_end_run_player_container.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/pages/menu_profile.gd"))
