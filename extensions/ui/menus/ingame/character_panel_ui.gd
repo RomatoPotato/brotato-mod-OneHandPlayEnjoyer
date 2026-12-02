@@ -1,7 +1,7 @@
 extends "res://ui/menus/ingame/character_panel_ui.gd";
 
 const MOD_DIR_NAME = "RomatoPotato-OneHandPlayEnjoyer";
-const SCROLL_BUTTONS_HINT_ALT_NODE_NAME = "ScrollButtonsHintAlt";
+const SCROLL_BUTTONS_HINT_ALT_NODE_NAME = "ScrollButtonsHint";
 const BOTTOM_OFFSET_FALLBACK = 8;
 const SCROLL_STEP_OFFSET = 40; # for user to see previous info and not get confused
 
@@ -18,15 +18,16 @@ func _add_scroll_buttons_hint() -> void:
     if has_node(SCROLL_BUTTONS_HINT_ALT_NODE_NAME):
         return;
 	
-    var scroll_buttons_hint_alt_scene = load("res://mods-unpacked/%s/ui/scroll_buttons_hint_alt.tscn" % MOD_DIR_NAME);
+    var scroll_buttons_hint_scene = load("res://mods-unpacked/%s/ui/scroll_buttons_hint.tscn" % MOD_DIR_NAME);
 
-    if scroll_buttons_hint_alt_scene == null:
+    if scroll_buttons_hint_scene == null:
         return
 
     var character_infos_parent = _character_infos_container.get_parent();
-    var scroll_buttons_hint = scroll_buttons_hint_alt_scene.instance() as ScrollButtonsHint;
+    var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
     var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
+    scroll_buttons_hint.is_alt = true;
     scroll_buttons_hint.move_left(scrollbar_width);
     scroll_buttons_hint.move_up(_get_bottom_offset());
     scroll_buttons_hint.hide();

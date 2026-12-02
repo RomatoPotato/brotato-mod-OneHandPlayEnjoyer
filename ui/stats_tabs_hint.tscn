@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/tab_right.png" type="Texture" id=1]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/tab_left.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/stats_tabs_hint.gd" type="Script" id=3]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/tab_left_alt.png" type="Texture" id=4]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/tab_right_alt.png" type="Texture" id=5]
+
+[node name="StatsTabsHint" type="HBoxContainer"]
+margin_right = 360.0
+margin_bottom = 45.0
+custom_constants/separation = 10
+alignment = 1
+script = ExtResource( 3 )
+tab_left_hint_texture = ExtResource( 2 )
+tab_left_hint_alt_texture = ExtResource( 4 )
+tab_right_hint_texture = ExtResource( 1 )
+tab_right_hint_alt_texture = ExtResource( 5 )
+
+[node name="StatsTabLeftHint" type="TextureRect" parent="."]
+unique_name_in_owner = true
+margin_left = 132.0
+margin_right = 175.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 43, 33 )
+size_flags_horizontal = 5
+size_flags_vertical = 5
+expand = true
+stretch_mode = 6
+
+[node name="StatsTabRightHint" type="TextureRect" parent="."]
+unique_name_in_owner = true
+margin_left = 185.0
+margin_right = 228.0
+margin_bottom = 45.0
+rect_min_size = Vector2( 43, 33 )
+size_flags_horizontal = 5
+size_flags_vertical = 5
+expand = true
+stretch_mode = 6
