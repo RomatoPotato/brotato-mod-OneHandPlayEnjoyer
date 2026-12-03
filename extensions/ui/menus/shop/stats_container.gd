@@ -5,7 +5,6 @@ const TABS_HINT_NODE_NAME = "StatsTabsHint";
 
 var is_alt = false;
 
-# TODO: убирать подсказки при подключении с геймпада
 func add_tabs_hint(alt: bool = false) -> void:
     var parent_container = get_node_or_null("MarginContainer/VBoxContainer2");
     if parent_container == null:
