@@ -10,8 +10,20 @@ func _ready() -> void :
 
     var v_bar = _scroll_container.get_v_scrollbar();
 
-    if v_bar:
-        v_bar.connect("visibility_changed", self, "_check_scrollbar")
+    if v_bar and not RunData.is_coop_run:
+        v_bar.connect("visibility_changed", self, "_check_scrollbar");
+
+
+func set_data(p_item_data: ItemParentData, _player_index: int) -> void :
+    .set_data(p_item_data, _player_index);
+
+    if CoopService.is_player_using_keyboard(player_index):
+        var v_bar = _scroll_container.get_v_scrollbar();
+
+        if _global_container.visible and v_bar and v_bar.visible:
+            _show_scroll_buttons_hint();
+        else:
+            _hide_scroll_buttons_hint();
 
 
 func _add_scroll_buttons_hint() -> void:

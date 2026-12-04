@@ -1,9 +1,16 @@
 extends "res://ui/menus/shop/item_popup.gd";
 
+var is_in_coop_menu = false;
+
+func _ready() -> void :
+    if not RunData.is_coop_run:
+        _panel._item_description.add_scroll_buttons_hint();
+
+
 func _input(event: InputEvent) -> void :
     ._input(event);
 
-    if visible:
+    if visible and (not RunData.is_coop_run or RunData.is_coop_run and is_in_coop_menu):
         _panel._item_description.handle_input(event);
 
 

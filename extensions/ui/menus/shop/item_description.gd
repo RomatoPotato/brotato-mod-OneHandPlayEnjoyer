@@ -4,9 +4,10 @@ const MOD_DIR_NAME = "RomatoPotato-OneHandPlayEnjoyer";
 const SCROLL_BUTTONS_HINT_NODE_NAME = "ScrollButtonsHint"
 const SCROLL_STEP_OFFSET = 40; # for user to see previous info and not get confused
 
+var disable_scrollbar_check = false;
+
 func _ready() -> void : # TODO: убрать кнопки у кооп персонажей, играющих не с клавы
     _replace_separation();
-    _add_scroll_buttons_hint();
 		
     var v_bar = _scroll_container.get_v_scrollbar();
 
@@ -37,7 +38,7 @@ func _replace_separation() -> void: # necessary to maintain the same height of t
 		move_child(separator, _scroll_container.get_index() + 1);
 
 
-func _add_scroll_buttons_hint() -> void:
+func add_scroll_buttons_hint() -> void:
     if has_node(SCROLL_BUTTONS_HINT_NODE_NAME):
         return;
 	
@@ -56,14 +57,14 @@ func _add_scroll_buttons_hint() -> void:
     move_child(scroll_buttons_hint, _scroll_container.get_index() + 1);
 
 
-func _show_scroll_buttons_hint() -> void:
+func show_scroll_buttons_hint() -> void:
     var scroll_buttons_hint = get_node_or_null(SCROLL_BUTTONS_HINT_NODE_NAME);
 
     if scroll_buttons_hint:
         scroll_buttons_hint.show();
     
     
-func _hide_scroll_buttons_hint() -> void:
+func hide_scroll_buttons_hint() -> void:
     var scroll_buttons_hint = get_node_or_null(SCROLL_BUTTONS_HINT_NODE_NAME);
 
     if scroll_buttons_hint:
@@ -71,15 +72,18 @@ func _hide_scroll_buttons_hint() -> void:
 
 
 func _check_scrollbar() -> void:
-	var v_bar = _scroll_container.get_v_scrollbar();
+    if disable_scrollbar_check:
+        return;
 
-	if v_bar.visible:
-		_show_scroll_buttons_hint();
-	else:
-		_hide_scroll_buttons_hint();
+    var v_bar = _scroll_container.get_v_scrollbar();
+
+    if v_bar.visible:
+	    show_scroll_buttons_hint();
+    else:
+	    hide_scroll_buttons_hint();
 
 
-func handle_input(event: InputEvent): # TODO: в кооп магазе у всех игроков происходит скролл
+func handle_input(event: InputEvent):
     var scroll_step = _scroll_container.rect_size.y - SCROLL_STEP_OFFSET;
 
     if event is InputEventKey and event.pressed:

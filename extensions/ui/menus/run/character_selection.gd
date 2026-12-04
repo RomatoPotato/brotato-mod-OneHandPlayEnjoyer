@@ -25,5 +25,5 @@ func _get_keyboard_player_index():
         return 0
 
     for player_index in RunData.get_player_count():
-        if CoopService.get_player_input_type(player_index) == CoopService.PlayerType.KEYBOARD_AND_MOUSE:
+        if CoopService.is_player_using_keyboard(player_index):
             return player_index

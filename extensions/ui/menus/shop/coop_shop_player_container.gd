@@ -8,10 +8,8 @@ func _ready():
 
 
 func _input(event: InputEvent) -> void :
-    if CoopService.is_player_using_gamepad(player_index):
-        return;
-    
-    carousel.handle_input(event);
+    if CoopService.is_player_using_keyboard(player_index):
+        carousel.handle_input(event);
 
 
 func _set_focus_after_carousel_index_change(index: int) -> void:

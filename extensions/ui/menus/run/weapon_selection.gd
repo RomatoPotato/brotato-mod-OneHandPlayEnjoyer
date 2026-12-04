@@ -1,5 +1,16 @@
 extends "res://ui/menus/run/weapon_selection.gd";
 
+func _ready() -> void :
+    ._ready();
+
+    if RunData.is_coop_run:
+        for player_index in RunData.get_player_count():
+            if CoopService.is_player_using_keyboard(player_index):
+                _get_panels()[player_index]._item_description.add_scroll_buttons_hint();
+    else:
+        _get_panels()[0]._item_description.add_scroll_buttons_hint();
+
+
 func _input(event: InputEvent) -> void:
     ._input(event)
 
@@ -7,7 +18,7 @@ func _input(event: InputEvent) -> void:
         for player_index in RunData.get_player_count():
             var panel = _get_panels()[player_index];
 
-            if CoopService.get_player_input_type(player_index) == CoopService.PlayerType.KEYBOARD_AND_MOUSE:
+            if CoopService.is_player_using_keyboard(player_index):
                 panel._item_description.handle_input(event)
 
             if not RunData.player_has_weapon_slots(player_index):

@@ -12,6 +12,7 @@ func _init():
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/shop.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/base_shop.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/item_popup.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/coop_item_popup.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/stats_container.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/coop_shop_player_container.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/character_panel_ui.gd"))
@@ -25,3 +26,4 @@ func _init():
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/pages/menu_options.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/pages/menu_codex.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/hud/ui_better_tab_container.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("singletons/coop_service.gd"))
