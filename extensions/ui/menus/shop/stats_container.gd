@@ -5,6 +5,12 @@ const TABS_HINT_NODE_NAME = "StatsTabsHint";
 
 var is_alt = false;
 
+func _ready() -> void :
+    _try_show_tab_hint();
+
+    UIService.connect("change_device", self, "_try_show_tab_hint");
+
+
 func add_tabs_hint(alt: bool = false) -> void:
     var parent_container = get_node_or_null("MarginContainer/VBoxContainer2");
     if parent_container == null:
@@ -50,6 +56,14 @@ func hide_tab_hint():
     if tabs_hint:
         tabs_hint.tab_left_hint.hide();
         tabs_hint.tab_right_hint.hide();
+
+
+func _try_show_tab_hint():
+    if not RunData.is_coop_run: 
+        if UIService.current_device != CoopService.PlayerType.KEYBOARD_AND_MOUSE:
+            hide_tab_hint();
+        else:
+            show_tab_hint();
 
     
 func handle_input(event: InputEvent, handle_flag: bool = true):

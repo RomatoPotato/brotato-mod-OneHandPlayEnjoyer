@@ -7,6 +7,7 @@ func _ready() -> void :
         for player_index in RunData.get_player_count():
             if CoopService.is_player_using_keyboard(player_index):
                 _get_panels()[player_index]._item_description.add_scroll_buttons_hint();
+                _get_panels()[player_index]._item_description.show_hint = true;
     else:
         _get_panels()[0]._item_description.add_scroll_buttons_hint();
 

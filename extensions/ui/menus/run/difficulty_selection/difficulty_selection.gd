@@ -4,7 +4,6 @@ func _ready() -> void :
     ._ready();
 
     if not RunData.is_coop_run:
-        _character_panel._item_description.add_scroll_buttons_hint();
         _weapon_panel._item_description.add_scroll_buttons_hint();
 
 
