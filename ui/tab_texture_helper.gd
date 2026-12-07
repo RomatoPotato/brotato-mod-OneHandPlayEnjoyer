@@ -11,8 +11,8 @@ func _init(lb_texture: InputIcon, rb_texture: InputIcon):
     _lb_texture = lb_texture;
     _rb_texture = rb_texture;
 
-    _tab_left_texture = load("res://mods-unpacked/%s/ui/icons/tab_left_alt.png" % MOD_DIR_NAME);
-    _tab_right_texture = load("res://mods-unpacked/%s/ui/icons/tab_right_alt.png" % MOD_DIR_NAME);
+    _tab_left_texture = load("res://mods-unpacked/%s/ui/icons/OHPE_tab_left_alt.png" % MOD_DIR_NAME);
+    _tab_right_texture = load("res://mods-unpacked/%s/ui/icons/OHPE_tab_right_alt.png" % MOD_DIR_NAME);
 
     _try_change_keyboard_tab_texture();
 

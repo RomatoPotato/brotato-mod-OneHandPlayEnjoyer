@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=2]
 
 [ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/tier_hint.gd" type="Script" id=1]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_1.png" type="Texture" id=2]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_3.png" type="Texture" id=3]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_2.png" type="Texture" id=4]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_4.png" type="Texture" id=5]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_1.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_3.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_2.png" type="Texture" id=4]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_4.png" type="Texture" id=5]
 
 [node name="TierHint" type="HBoxContainer"]
 anchor_right = 1.0

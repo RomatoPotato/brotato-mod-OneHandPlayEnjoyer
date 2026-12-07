@@ -2,10 +2,10 @@ extends "res://ui/menus/pages/menu_codex.gd";
 
 const TAB_TEXTURE_HELPER = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/tab_texture_helper.gd");
 
-const tier_1_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_1.png");
-const tier_2_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_2.png");
-const tier_3_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_3.png");
-const tier_4_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_4.png");
+const tier_1_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_1.png");
+const tier_2_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_2.png");
+const tier_3_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_3.png");
+const tier_4_hint_icon = preload("res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_4.png");
 
 const tier_hint_icons_by_tier = [tier_1_hint_icon, tier_2_hint_icon, tier_3_hint_icon, tier_4_hint_icon];
 

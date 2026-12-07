@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=2]
 
 [ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/scroll_buttons_hint.gd" type="Script" id=1]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_up.png" type="Texture" id=2]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_down.png" type="Texture" id=3]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_down_alt.png" type="Texture" id=4]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/scroll_up_alt.png" type="Texture" id=5]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_scroll_up.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_scroll_down.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_scroll_down_alt.png" type="Texture" id=4]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_scroll_up_alt.png" type="Texture" id=5]
 
 [node name="ScrollButtonsHint" type="Control"]
 mouse_filter = 2

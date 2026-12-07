@@ -1,8 +1,8 @@
 [gd_scene load_steps=4 format=2]
 
 [ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/tab_hint.gd" type="Script" id=1]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_1.png" type="Texture" id=2]
-[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_2.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_1.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/OHPE_key_2.png" type="Texture" id=3]
 
 [node name="TabHint" type="HBoxContainer"]
 rect_min_size = Vector2( 33, 33 )
