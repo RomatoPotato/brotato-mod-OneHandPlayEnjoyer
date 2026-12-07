@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/tier_hint.gd" type="Script" id=1]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_1.png" type="Texture" id=2]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_3.png" type="Texture" id=3]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_2.png" type="Texture" id=4]
+[ext_resource path="res://mods-unpacked/RomatoPotato-OneHandPlayEnjoyer/ui/icons/key_4.png" type="Texture" id=5]
+
+[node name="TierHint" type="HBoxContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 2
+script = ExtResource( 1 )
+tier_0_hint_texture = ExtResource( 2 )
+tier_1_hint_texture = ExtResource( 4 )
+tier_2_hint_texture = ExtResource( 3 )
+tier_3_hint_texture = ExtResource( 5 )
+
+[node name="TextureRect" type="TextureRect" parent="."]
+margin_left = 1879.0
+margin_right = 1912.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 33, 0 )
+size_flags_vertical = 5
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="EmptySpace" type="Control" parent="."]
+margin_left = 1916.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+rect_min_size = Vector2( 4, 0 )
+mouse_filter = 1
+size_flags_vertical = 5
+__meta__ = {
+"_editor_description_": ""
+}

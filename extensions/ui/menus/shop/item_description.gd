@@ -7,7 +7,7 @@ const SCROLL_STEP_OFFSET = 40; # for user to see previous info and not get confu
 var disable_scrollbar_check = false;
 var show_hint = true;
 
-func _ready() -> void : # TODO: убрать кнопки у кооп персонажей, играющих не с клавы
+func _ready() -> void :
 	_replace_separation();
 	_try_show_hint();
 
@@ -51,7 +51,7 @@ func add_scroll_buttons_hint() -> void:
 	var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
 	var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
-	scroll_buttons_hint.move_left(scrollbar_width);
+	scroll_buttons_hint.padding_right = scrollbar_width;
 	scroll_buttons_hint.hide();
 
 	add_child(scroll_buttons_hint);
@@ -95,7 +95,7 @@ func _try_show_hint():
 		show_scroll_buttons_hint();
 
 
-func _check_scrollbar() -> void: # TODO: попробовать поменять на set_item()
+func _check_scrollbar() -> void:
 	if disable_scrollbar_check:
 		return;
 

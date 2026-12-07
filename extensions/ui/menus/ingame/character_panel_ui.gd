@@ -43,8 +43,8 @@ func _add_scroll_buttons_hint() -> void:
     var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
     scroll_buttons_hint.is_alt = true;
-    scroll_buttons_hint.move_left(scrollbar_width);
-    scroll_buttons_hint.move_up(_get_bottom_offset());
+    scroll_buttons_hint.padding_right = scrollbar_width;
+    scroll_buttons_hint.padding_bottom = _get_bottom_offset();
     scroll_buttons_hint.hide();
 
     character_infos_parent.add_child(scroll_buttons_hint);

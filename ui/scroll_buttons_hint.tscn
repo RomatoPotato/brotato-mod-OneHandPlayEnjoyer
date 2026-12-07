@@ -19,9 +19,6 @@ unique_name_in_owner = true
 modulate = Color( 1, 1, 1, 0.588235 )
 anchor_left = 1.0
 anchor_right = 1.0
-margin_left = -90.0
-margin_top = -33.0
-margin_right = -45.0
 expand = true
 stretch_mode = 5
 
@@ -30,7 +27,5 @@ unique_name_in_owner = true
 modulate = Color( 1, 1, 1, 0.588235 )
 anchor_left = 1.0
 anchor_right = 1.0
-margin_left = -45.0
-margin_top = -33.0
 expand = true
 stretch_mode = 5
