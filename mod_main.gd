@@ -17,6 +17,8 @@ func _init():
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/shop/coop_shop_player_container.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/character_panel_ui.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/ingame_main_menu.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/upgrades_ui.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/ingame/coop_upgrades_ui_player_container.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/character_selection.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/weapon_selection.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/menus/run/difficulty_selection/difficulty_selection.gd"))
