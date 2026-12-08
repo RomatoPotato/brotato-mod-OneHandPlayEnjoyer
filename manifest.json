@@ -2,7 +2,7 @@
 	"name": "OneHandPlayEnjoyer",
 	"namespace": "RomatoPotato",
 	"version_number": "1.0.0",
-	"description": "",
+	"description": "This mod allows you to play using only your left hand on the keyboard (WASD) without touching your mouse",
 	"website_url": "",
 	"dependencies": [],
 	"extra": {

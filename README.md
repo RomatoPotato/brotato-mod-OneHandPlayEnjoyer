@@ -1,0 +1,2 @@
+This mod allows you to play using only your left hand on the keyboard (WASD) without touching your mouse. Your right hand is free and can do whatever it wants!
+I made this mod for myself, but it would be cool if you find it useful too :D

@@ -91,7 +91,7 @@ func _add_scroll_buttons_hint() -> void:
     if scroll_buttons_hint_scene == null:
         return;
 
-    var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
+    var scroll_buttons_hint = scroll_buttons_hint_scene.instance();
 
     var scrollbar_width = $"%scroll_right_items".get_v_scrollbar().rect_size.x;
     var tab_container_right_pos = better_tab_container.rect_position.x + better_tab_container.rect_size.x;

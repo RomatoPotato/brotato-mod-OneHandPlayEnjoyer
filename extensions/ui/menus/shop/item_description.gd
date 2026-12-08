@@ -48,7 +48,7 @@ func add_scroll_buttons_hint() -> void:
 	if scroll_buttons_hint_scene == null:
 		return
 
-	var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
+	var scroll_buttons_hint = scroll_buttons_hint_scene.instance();
 	var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
 	scroll_buttons_hint.padding_right = scrollbar_width;

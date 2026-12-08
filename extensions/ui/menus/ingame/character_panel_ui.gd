@@ -39,7 +39,7 @@ func _add_scroll_buttons_hint() -> void:
         return
 
     var character_infos_parent = _character_infos_container.get_parent() as VBoxContainer;
-    var scroll_buttons_hint = scroll_buttons_hint_scene.instance() as ScrollButtonsHint;
+    var scroll_buttons_hint = scroll_buttons_hint_scene.instance();
     var scrollbar_width = _scroll_container.get_v_scrollbar().rect_size.x;
 
     scroll_buttons_hint.is_alt = true;
