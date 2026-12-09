@@ -1,8 +1,6 @@
 extends "res://ui/menus/ingame/upgrades_ui.gd";
 
 func _ready() -> void :
-    ._ready();
-
     if _item_popup != null:
         var popup_description = _item_popup._panel._item_description;
         popup_description.add_scroll_buttons_hint();

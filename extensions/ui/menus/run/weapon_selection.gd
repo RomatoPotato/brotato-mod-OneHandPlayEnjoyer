@@ -1,8 +1,6 @@
 extends "res://ui/menus/run/weapon_selection.gd";
 
 func _ready() -> void :
-    ._ready();
-
     if RunData.is_coop_run:
         for player_index in RunData.get_player_count():
             if CoopService.is_player_using_keyboard(player_index):

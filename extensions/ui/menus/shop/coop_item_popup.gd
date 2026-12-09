@@ -6,7 +6,7 @@ const COOP_SCROLL_DOWN_ACTION = "coop_scroll_down";
 func _set_player_index(value: int) -> void :
     ._set_player_index(value);
 
-    if CoopService.is_player_using_keyboard(player_index):
+    if CoopService.is_player_using_keyboard(value):
         _panel._item_description.add_scroll_buttons_hint();
 
 

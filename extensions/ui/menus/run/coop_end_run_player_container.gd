@@ -2,8 +2,6 @@ extends "res://ui/menus/run/coop_end_run_player_container.gd";
 
 
 func _ready():
-    ._ready();
-
     if not carousel.are_trigger_buttons_active():
         carousel.add_tab_hints();
 

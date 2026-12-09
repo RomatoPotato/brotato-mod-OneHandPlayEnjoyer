@@ -86,7 +86,7 @@ func _get_bottom_offset():
 
 
 func _show_scroll_buttons_hint() -> void:
-    if not show_hint:
+    if not show_hint or _random_icon_container.visible:
         _hide_scroll_buttons_hint();
         return;
 
