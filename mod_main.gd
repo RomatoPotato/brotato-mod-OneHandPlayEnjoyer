@@ -31,3 +31,4 @@ func _init():
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("ui/hud/ui_better_tab_container.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("singletons/coop_service.gd"))
 	ModLoaderMod.install_script_extension(ext_dir.plus_file("singletons/ui_service.gd"))
+	ModLoaderMod.install_script_extension(ext_dir.plus_file("singletons/input_service.gd"))
