@@ -15,5 +15,12 @@ func _ready() -> void :
 
 
 func _input(event: InputEvent) -> void :
+    if not is_visible_in_tree():
+        return;
+
     if _stats_container != null:
         _stats_container.handle_input(event);
+
+    var player_count = RunData.get_player_count();
+    for player_index in player_count:
+        _get_player_container(player_index).handle_input(event);

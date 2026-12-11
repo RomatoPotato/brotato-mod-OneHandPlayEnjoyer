@@ -67,6 +67,9 @@ func _try_show_tab_hint():
 
     
 func handle_input(event: InputEvent, handle_flag: bool = true):
+    if not is_visible_in_tree():
+        return;
+
     if event is InputEventKey and event.pressed and handle_flag:
         if (is_alt and (event.physical_scancode == KEY_Q or event.physical_scancode == KEY_E)) or (not is_alt and (event.physical_scancode == KEY_1 or event.physical_scancode == KEY_2)):
             if focused_tab == Tab.PRIMARY:

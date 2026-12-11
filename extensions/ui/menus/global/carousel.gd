@@ -102,6 +102,9 @@ func show_tab_hints():
 
 
 func handle_input(event: InputEvent):
+    if not is_visible_in_tree():
+        return;
+
     if event is InputEventKey and event.pressed:
         if event.physical_scancode == KEY_1 and index > 0:
             _on_ArrowLeft_pressed();

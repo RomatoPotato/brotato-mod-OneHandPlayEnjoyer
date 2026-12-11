@@ -108,6 +108,9 @@ func _check_scrollbar() -> void:
 
 
 func handle_input(event: InputEvent):
+	if not is_visible_in_tree():
+		return;
+
 	var scroll_step = _scroll_container.rect_size.y - SCROLL_STEP_OFFSET;
 
 	if event is InputEventKey and event.pressed:
